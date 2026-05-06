@@ -1,0 +1,5 @@
+Django
+djangorestframework
+pinecone-client
+openai
+mysqlclient

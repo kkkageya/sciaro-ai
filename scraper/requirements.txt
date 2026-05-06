@@ -1,0 +1,3 @@
+Scrapy
+mysqlclient
+python-dotenv
